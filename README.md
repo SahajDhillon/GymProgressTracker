@@ -1,70 +1,70 @@
-# Getting Started with Create React App
+# Gym Progress Tracker - Body Measurement Tool
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A beautiful, interactive web application for tracking your monthly body measurements and calculating gym progress.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- 👥 **Multi-user support**: Each user has their own private measurements stored in the browser
+- 📊 **Monthly Body Measurements**: Track weight, chest, waist, hips, arms, thighs, calves, neck, and shoulders
+- 📈 **Progress Visualization**: Interactive charts showing your progress over time
+- 📉 **Progress Comparison**: See changes compared to previous measurements with trend indicators
+- 💾 **Local Storage**: All data is saved locally in your browser
+- 🎨 **Modern UI**: Beautiful, responsive design with smooth animations
+- ✏️ **Edit & Delete**: Easily manage your measurement history
 
-### `npm start`
+## Getting Started
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Installation
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+1. Install dependencies:
+```bash
+npm install
+```
 
-### `npm test`
+2. Start the development server:
+```bash
+npm run dev
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+3. Open your browser and navigate to the URL shown in the terminal (usually `http://localhost:5173`)
 
-### `npm run build`
+### Building for Production
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+npm run build
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+The built files will be in the `dist` directory.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Usage
 
-### `npm run eject`
+1. **Add a Measurement**: Click the "Add Measurement" button and fill in your body measurements for the current date
+2. **View Overview**: See your latest measurements with progress indicators compared to the previous entry
+3. **View Charts**: Check out interactive line charts showing your progress over time for each measurement
+4. **View History**: Browse all your past measurements, edit or delete entries as needed
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Technologies Used
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- React 18
+- Vite
+- Tailwind CSS
+- Recharts (for data visualization)
+- Lucide React (for icons)
+- LocalStorage (for data persistence)
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Measurement Fields
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- Weight (kg)
+- Chest (in)
+- Waist (in)
+- Hips (in)
+- Left Arm (in)
+- Right Arm (in)
+- Left Thigh (in)
+- Right Thigh (in)
+- Left Calf (in)
+- Right Calf (in)
+- Neck (in)
+- Shoulders (in)
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Enjoy tracking your fitness journey! 💪
